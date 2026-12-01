@@ -52,6 +52,4 @@ It is an educational, deterministic **simulation of AI-integrated application wo
 
 The `student-demo` and `instructor-demo` tokens are deliberately hard-coded teaching values. They are **not real authentication credentials** and must never be treated as a secure authentication mechanism.
 
-## Submission
 
-Use the E-Campus Practical Laboratories assessment. Submit the final PDF report and a private or authorised GitHub repository with executed evidence, excluding any real sensitive information.
